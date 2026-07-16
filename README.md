@@ -1,1 +1,17 @@
-This is a code that ight help you in your math and logic. It helps to calculate acceleration, strenght and mass. 
+# Automation of the Fundamental Law of Dynamics
+
+This Python project helps calculate force, mass, and acceleration using Newton's Second Law.
+
+## Features
+
+- Calculate force
+- Calculate mass
+- Calculate acceleration
+
+## Language
+
+Python
+
+## Author
+
+Gabriel Batista
